@@ -1,0 +1,75 @@
+{
+ "build": 8,
+ "version": "0.2.0",
+ "notes": [
+  "Three new maps. Our galaxy starts on Earth, with real stars, nebulae and clusters around it. Spiral galaxy and Wild galaxy are drawn new every time, guided by how real galaxies look.",
+  "Rivals start close enough to meet, and you meet them when your borders come near each other.",
+  "New game shows which size fits your number of rivals.",
+  "The game now stores a running copy twice a minute, so closing the app never loses more than that.",
+  "New Credits screen in Settings for the star data."
+ ],
+ "modules": [
+  {
+   "id": "ai_empires",
+   "name": "Rival empires",
+   "description": "Computer empires that expand, build, fight and make peace.",
+   "turnOn": "new-games"
+  },
+  {
+   "id": "anomalies",
+   "name": "Anomalies",
+   "description": "Some surveys turn up something strange, and you decide what to do.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "colonies",
+   "name": "Colonies",
+   "description": "Colony ships settle worlds, and each world gets a focus.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "combat",
+   "name": "Battles",
+   "description": "Hostile fleets fight when they meet, and systems can be taken.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "fleets",
+   "name": "Fleets",
+   "description": "Build warships, group them and send them along the lanes.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "population",
+   "name": "Population",
+   "description": "Worlds fill with people over time, up to what they can hold.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "production",
+   "name": "Production",
+   "description": "People turn into energy, minerals, alloys and research, by each world’s focus.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "stations",
+   "name": "Stellar production",
+   "description": "Stations on deposits bring in resources every month.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "survey",
+   "name": "Exploration",
+   "description": "Scouts travel the lanes and reveal what each system holds.",
+   "turnOn": "anytime"
+  },
+  {
+   "id": "tech",
+   "name": "Research",
+   "description": "Pick one of three technologies at a time and grow stronger.",
+   "turnOn": "anytime"
+  }
+ ],
+ "size": 267657,
+ "file": "galaxy-0.2.0-8.json"
+}
